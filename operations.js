@@ -1,6 +1,6 @@
 // addition de deux nombres
 function add(a, b) {
-    return a + b;
+    return a + b; // Commentaire important
 }
 //soustraction de deux nombres
 function subtract(a, b) {
