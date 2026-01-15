@@ -13,7 +13,7 @@ function multiply(a, b) {
 
 function divide(a, b) {
     if (b === 0) {
-        return "Erreur: division par zéro";
+        return "Erreur: division par zéro interdit";
     }
     return a / b;
 }
